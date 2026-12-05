@@ -6,7 +6,9 @@ Fully static site. No build step, no backend, no JavaScript dependencies.
 - `index.html` — the whole site (single page, anchor navigation)
 - `styles.css` — all styles
 - `shield-mark.svg` — logo mark / favicon
-- `assets/*.webp` — line illustrations used on the page
+- `assets/dr-trivikram-reddy.jpg` — ADD THIS: portrait photo of Dr. Trivikram Reddy.
+  The "Our Doctor" section shows an initials placeholder until this file exists;
+  drop the photo in (4:5 portrait crop works best) and it appears automatically.
 
 ## Run locally
 Open `index.html` in any browser, or serve the folder:
